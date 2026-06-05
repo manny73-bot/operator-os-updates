@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2026-06-05",
+  "releaseNotes": [
+    "Initial Operator OS beta release",
+    "Manual creator capture",
+    "Lead qualification workflow",
+    "Flozy-ready CSV export",
+    "Native Check for Updates menu"
+  ],
+  "macArm64DmgUrl": "",
+  "downloadPageUrl": "",
+  "minimumSupportedVersion": "1.0.0"
+}
