@@ -1,14 +1,9 @@
 {
-  "version": "1.0.0",
-  "releaseDate": "2026-06-05",
+  "version": "1.0.1",
+  "releaseDate": "2026-06-07",
   "releaseNotes": [
-    "Initial Operator OS beta release",
-    "Manual creator capture",
-    "Lead qualification workflow",
-    "Flozy-ready CSV export",
-    "Native Check for Updates menu"
+    "Cleaned up the sidebar subtitle so the brand block displays more professionally."
   ],
-  "macArm64DmgUrl": "",
-  "downloadPageUrl": "",
+  "downloadPageUrl": "https://github.com/manny73-bot/creatorlead-os/releases/tag/v1.0.1",
   "minimumSupportedVersion": "1.0.0"
 }
