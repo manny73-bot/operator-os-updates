@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "releaseDate": "2026-06-07",
+  "version": "1.1.1",
+  "releaseDate": "2026-07-12",
   "releaseNotes": [
-    "Cleaned up the sidebar subtitle so the brand block displays more professionally."
+    "TEST ONLY — Mac update dress rehearsal. Not a production release. Safe to ignore."
   ],
-  "downloadPageUrl": "https://github.com/manny73-bot/creatorlead-os/releases/tag/v1.0.1",
+  "downloadPageUrl": "https://github.com/manny73-bot/operator-os-updates/releases/tag/v1.1.1-test",
   "minimumSupportedVersion": "1.0.0"
 }
