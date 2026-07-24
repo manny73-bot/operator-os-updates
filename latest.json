@@ -1,9 +1,11 @@
 {
-  "version": "1.0.1",
-  "releaseDate": "2026-06-07",
+  "version": "1.1.0",
+  "releaseDate": "2026-07-22",
   "releaseNotes": [
-    "Cleaned up the sidebar subtitle so the brand block displays more professionally."
+    "Activate Operator OS using your Whop-issued license key.",
+    "One active device per license, with license transfer between devices.",
+    "Improved lead import and AI Briefing reliability."
   ],
-  "downloadPageUrl": "https://github.com/manny73-bot/creatorlead-os/releases/tag/v1.0.1",
+  "downloadPageUrl": "https://operator-os-license.monetizetribe.workers.dev/download",
   "minimumSupportedVersion": "1.0.0"
 }
